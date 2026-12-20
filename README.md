@@ -1,6 +1,6 @@
 ### Clinical Pharmacist · Healthcare AI Workflows & Safety Guardrails
 
-I'm a clinical pharmacist building practical clinical tools, deterministic safety guardrails, and healthcare data extraction pipelines. Every project below tackles a real everyday bottleneck in pharmacy and healthcare operations—avoidable Prior Authorizations, biosimilar substitution checks, nursing home medication safety, OTC drug overlaps, hormone chart interpretation, and legacy pathology report indexing—with **zero-install live web apps** you can click and test in 30 seconds.
+I'm a pharmacist building practical clinical tools, deterministic safety guardrails, and healthcare data extraction pipelines. Every project below is something that came across my mind as a problem or asked a friend what's a bottleneck in their day to day at work.
 
 #### Live Interactive Clinical Tools (Click Any App to Try — No Login or Setup)
 
