@@ -1,11 +1,14 @@
 ### Clinical Pharmacist · Healthcare AI Workflows & Safety Guardrails
 
-I'm a clinical pharmacist building practical clinical tools, deterministic safety guardrails, and healthcare data extraction pipelines. Every project below tackles a real everyday bottleneck in pharmacy and outpatient care—avoidable Prior Authorizations, biosimilar substitution checks, nursing home medication safety, OTC drug overlaps, and hormone chart interpretation—with **zero-install live web apps** you can click and test in 30 seconds.
+I'm a clinical pharmacist building practical clinical tools, deterministic safety guardrails, and healthcare data extraction pipelines. Every project below tackles a real everyday bottleneck in pharmacy and healthcare operations—avoidable Prior Authorizations, biosimilar substitution checks, nursing home medication safety, OTC drug overlaps, hormone chart interpretation, and legacy pathology report indexing—with **zero-install live web apps** you can click and test in 30 seconds.
 
 #### Live Interactive Clinical Tools (Click Any App to Try — No Login or Setup)
 
 - **[Ambulatory Care Formulary Quick-Check](https://github.com/finchtuna/formulary-checker)** — Look up which diabetes, blood pressure, cholesterol, and asthma medications California Medi-Cal Rx covers **without a Prior Authorization (PA)**—and catch brand-only traps (like *Symbicort* vs. generic *Breyna*) before prescribing.  
   **[Open Live App](https://finchtuna.github.io/formulary-checker/)** · [Before & After Sample Data](https://github.com/finchtuna/formulary-checker/tree/main/sample_data)
+
+- **[Surgical Pathology Biorepository Extractor](https://github.com/finchtuna/surgical-pathology-extractor)** — Offline PDF/OCR extraction pipeline built to help migrate 5,000+ legacy surgical pathology reports into a searchable tissue inventory (extracting tissue type, cancer subtype, and pathology assessment with a human verification step for ~50 reports/day).  
+  **[Open Live App](https://finchtuna.github.io/surgical-pathology-extractor/)** · [Before & After Sample Data](https://github.com/finchtuna/surgical-pathology-extractor/tree/main/sample_data)
 
 - **[FDA Purple Book Quick-Check](https://github.com/finchtuna/purple-book-redesign)** — Search 2,173 FDA biologic records grouped into 832 clean products to see which biologic drugs (like *Humira*) have **Biosimilars** and which are FDA-designated **Interchangeable** (eligible for pharmacy substitution).  
   **[Open Live App](https://finchtuna.github.io/purple-book-redesign/)** · [Before & After Sample Data](https://github.com/finchtuna/purple-book-redesign/tree/master/sample_data)
