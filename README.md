@@ -1,20 +1,20 @@
-### Clinical Pharmacist · Clinical AI Workflows & Evaluation Guardrails
+### Clinical Pharmacist · Healthcare AI Workflows & Safety Guardrails
 
-I'm a clinical pharmacist building practical AI workflows, deterministic evaluation guardrails, and structured healthcare data extraction pipelines. My work focuses on reducing real clinical bottlenecks—avoidable Prior Authorizations, biosimilar substitution checks, long-term care polypharmacy, and OTC safety—by pairing pharmacy domain rigor with automated schema and safety checks. Every project below runs live in 1 click (zero install) with before-and-after `/sample_data` and reproducible verification tests.
+I'm a clinical pharmacist building practical clinical tools, deterministic safety guardrails, and healthcare data extraction pipelines. Every project below tackles a real everyday bottleneck in pharmacy and outpatient care—avoidable Prior Authorizations, biosimilar substitution checks, nursing home medication safety, OTC drug overlaps, and hormone chart interpretation—with **zero-install live web apps** you can click and test in 30 seconds.
 
-#### Clinical Pharmacy & Healthcare AI Projects
+#### Live Interactive Clinical Tools (Click Any App to Try — No Login or Setup)
 
-- **[Ambulatory Care Formulary Quick-Check](https://github.com/finchtuna/formulary-checker)** — Offline-ready California Medi-Cal Rx formulary & PA cheat sheet (42,365 NDCs across Type 2 Diabetes, Hypertension, Hyperlipidemia, and Asthma) with 3-layer route-leak & Code I verification guardrails.  
-  [Live Demo](https://finchtuna.github.io/formulary-checker/) · [2-Min Cap Walkthrough](#) · [Sample Data](https://github.com/finchtuna/formulary-checker/tree/main/sample_data)
+- **[Ambulatory Care Formulary Quick-Check](https://github.com/finchtuna/formulary-checker)** — Look up which diabetes, blood pressure, cholesterol, and asthma medications California Medi-Cal Rx covers **without a Prior Authorization (PA)**—and catch brand-only traps (like *Symbicort* vs. generic *Breyna*) before prescribing.  
+  **[Open Live App](https://finchtuna.github.io/formulary-checker/)** · [Before & After Sample Data](https://github.com/finchtuna/formulary-checker/tree/main/sample_data)
 
-- **[FDA Purple Book Quick-Check](https://github.com/finchtuna/purple-book-redesign)** — Consolidates 2,173 FDA biologic licensing rows into 832 canonical BLAs for instant Reference → Biosimilar / Interchangeable family lookup and 3-way comparison, gated by FDA `351(a)`/`351(k)` regulatory invariants.  
-  [Live Demo](https://finchtuna.github.io/purple-book-redesign/) · [2-Min Cap Walkthrough](#) · [Sample Data](https://github.com/finchtuna/purple-book-redesign/tree/master/sample_data)
+- **[FDA Purple Book Quick-Check](https://github.com/finchtuna/purple-book-redesign)** — Search 2,173 FDA biologic records grouped into 832 clean products to see which biologic drugs (like *Humira*) have **Biosimilars** and which are FDA-designated **Interchangeable** (eligible for pharmacy substitution).  
+  **[Open Live App](https://finchtuna.github.io/purple-book-redesign/)** · [Before & After Sample Data](https://github.com/finchtuna/purple-book-redesign/tree/master/sample_data)
 
-- **[SNF Medication Safety Checker](https://github.com/finchtuna/nursing-home-med-checker)** — Zero-dependency deterministic geriatric rules engine (AGS Beers Criteria, Opioid+Benzo FDA Black Box, CMS F758/GDR antipsychotics, Fall Risk, Lab monitoring) with 4 synthetic SNF charts and a live custom med checker.  
-  [Live Demo](https://finchtuna.github.io/nursing-home-med-checker/) · [2-Min Cap Walkthrough](#) · [Sample Data](https://github.com/finchtuna/nursing-home-med-checker/tree/master/sample_data)
+- **[SNF Medication Safety Checker](https://github.com/finchtuna/nursing-home-med-checker)** — Reviews nursing home resident medication lists for geriatric hazards (opioid + sedative Black Box combinations, Beers Criteria drugs for adults 65+, fall-risk overload, and antipsychotic compliance) and drafts a consultant pharmacist review.  
+  **[Open Live App](https://finchtuna.github.io/nursing-home-med-checker/)** · [Before & After Sample Data](https://github.com/finchtuna/nursing-home-med-checker/tree/master/sample_data)
 
-- **[OTC Clinical Decision & Safety Engine](https://github.com/finchtuna/otc-decision-engine)** — 32 self-care OTC conditions enforcing 10 deterministic safety invariants (Big-3 hidden ingredient overlap detection, Reye's syndrome <18 block, FDA <4 cold block, Beers ≥65, red-flag referral suppression).  
-  [Live Demo](https://finchtuna.github.io/otc-decision-engine/) · [2-Min Cap Walkthrough](#) · [Sample Data](https://github.com/finchtuna/otc-decision-engine/tree/master/sample_data)
+- **[OTC Clinical Decision & Safety Engine](https://github.com/finchtuna/otc-decision-engine)** — Checks 32 common over-the-counter symptoms against 10 hard safety rules—automatically blocking hidden ingredient overlaps (like taking *Tylenol* on top of *NyQuil*), aspirin under age 18, cold meds under age 4, and red-flag symptoms that need a doctor.  
+  **[Open Live App](https://finchtuna.github.io/otc-decision-engine/)** · [Before & After Sample Data](https://github.com/finchtuna/otc-decision-engine/tree/master/sample_data)
 
-- **[Inito Fertility Hormone Chart Interpreter](https://github.com/finchtuna/inito-interpreter)** — Women's-health pharmacist pattern analysis across urine E3G, Beta-LH, and PdG trends with inline SVG charting, periovulatory NSAID / preconception TSH checks, ASRM referral triggers, and mandatory device-limitation disclosures.  
-  [Live Demo](https://finchtuna.github.io/inito-interpreter/) · [2-Min Cap Walkthrough](#) · [Sample Data](https://github.com/finchtuna/inito-interpreter/tree/master/sample_data)
+- **[Inito Fertility Hormone Chart Interpreter](https://github.com/finchtuna/inito-interpreter)** — Visualizes at-home urine hormone trends (E3G, Beta-LH, PdG) and flags common clinical pitfalls—PCOS multi-peak patterns, NSAIDs taken during the fertile window, preconception thyroid (TSH) targets, and fertility referral timelines.  
+  **[Open Live App](https://finchtuna.github.io/inito-interpreter/)** · [Before & After Sample Data](https://github.com/finchtuna/inito-interpreter/tree/master/sample_data)
