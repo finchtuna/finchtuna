@@ -1,4 +1,4 @@
-I'm a pharmacist building practical clinical tools, deterministic safety guardrails, and healthcare data extraction pipelines. Every project below is something that came across my mind as a problem or asked a friend what's a bottleneck in their day to day at work.
+I'm a pharmacist building cool stuff.
 
 #### Live Interactive Clinical Tools (Click Any App to Try — No Login or Setup)
 
